@@ -10,6 +10,7 @@
 ## 제외 기록
 - 2026-10-06 **용담(Gentiana scabra) 사진 제외**: Commons 메타데이터의 작성자 칸이 `~~`(업로드 때 서명 물결표가 그대로 남은 것)라 CC BY-SA 의 작성자 표기를 할 수 없고, 원본 파일 설명(de.wikipedia 이전, 작성자 Olbertz, 라이선스 GFDL 재라이선스 표기)이 허용 정책(GFDL 제외)과 맞지 않을 수 있어 정책에 따라 제외. `exclude` 맵에 올려 줄에서도 건너뛴다.
 - 2026-10-06 **가는오이풀(Sanguisorba minor)·맥문아재비(Ophiopogon jaburan) 사진 제외**(작성자 Kurt Stüber, 원문 `{{GFDL|migration=relicense}}` 단독 — Commons 는 CC BY-SA 3.0 으로 표시하나 「GFDL 제외」 정책과 충돌할 여지가 있어 보수적으로 제외, 총괄 결정).
+- 2026-11-16 **품종 사진 7종 → 같은 종(원종) 사진으로 교체**(대표 지시): 진달래·해당화·동백나무·앵초·귀룽나무·산호수·팔손이. 기존은 국립수목원 표준식물목록의 재배 품종 사진(예: 'Cornell Pink'·'Alba'·'Grand Prix'·'Mikado'·'Colorata'·'Variegata')이라 종 대표성이 낮았다. 새 사진은 Wikimedia Commons(CC0·CC BY·CC BY-SA, 원문 템플릿 확인 — 팔손이 BotGardBln 사진은 `{{GFDL|migration=relicense}}` 단독이라 제외하고 다른 사진 사용). 키(학명)는 그대로, 파일은 `-v2`(캐시 회피), 옛 `-v1` 삭제. 월별 줄 종 수는 교체 전후 동일(3월 8·4~10월 10·11월 4).
 
 ## 라이선스 제외 기준 (명문화, 2026-10-06 총괄)
 - **Commons 원문(파일 설명 위키텍스트)이 GFDL 단독(재라이선스 `migration=relicense` 포함)이면 제외, GFDL + CC 다중 라이선스(CC 선택 가능)면 허용.** API 의 「LicenseShortName」만 보지 말고 원문 템플릿을 확인한다.

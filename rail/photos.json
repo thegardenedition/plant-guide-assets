@@ -210,16 +210,16 @@
   },
   "prunus padus": {
    "nm": "귀룽나무",
-   "file": "prunus-padus-v1.jpg",
+   "file": "prunus-padus-v2.jpg",
    "w": 480,
    "h": 360,
-   "source": "국립수목원",
-   "creator": "국립수목원",
-   "license": "국립수목원 표준식물목록(이용허락 제한 없음)",
-   "licenseUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "sourceUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "originalUrl": "https://www.nature.go.kr/fileUpload/stplt/scnm/image/common/Prunus_padus_-Colorata-_1L.JPG",
-   "checkedAt": "2026-10-05"
+   "source": "Wikimedia Commons",
+   "creator": "Daniel Ballmer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_nah.jpg",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Prunus_padus_nah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "checkedAt": "2026-11-16"
   },
   "hanabusaya asiatica": {
    "nm": "금강초롱꽃",
@@ -379,16 +379,16 @@
   },
   "camellia japonica": {
    "nm": "동백나무",
-   "file": "camellia-japonica-v1.jpg",
+   "file": "camellia-japonica-v2.jpg",
    "w": 480,
    "h": 360,
-   "source": "국립수목원",
-   "creator": "국립수목원",
-   "license": "국립수목원 표준식물목록(이용허락 제한 없음)",
-   "licenseUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "sourceUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "originalUrl": "https://www.nature.go.kr/fileUpload/stplt/scnm/image/common/Camellia_japonica_-Grand_Prix-_1C.JPG",
-   "checkedAt": "2026-10-05"
+   "source": "Wikimedia Commons",
+   "creator": "Alpsdake",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camellia_japonica_(flower_s3).jpg",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Camellia_japonica_%28flower_s3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "checkedAt": "2026-11-16"
   },
   "rosa spinosissima": {
    "nm": "둥근인가목",
@@ -548,16 +548,16 @@
   },
   "ardisia pusilla": {
    "nm": "산호수",
-   "file": "ardisia-pusilla-v1.jpg",
+   "file": "ardisia-pusilla-v2.jpg",
    "w": 480,
    "h": 360,
-   "source": "국립수목원",
-   "creator": "국립수목원",
-   "license": "국립수목원 표준식물목록(이용허락 제한 없음)",
-   "licenseUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "sourceUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "originalUrl": "https://www.nature.go.kr/fileUpload/stplt/scnm/image/common/Ardisia_pusilla_-Variegata-_1L.JPG",
-   "checkedAt": "2026-10-05"
+   "source": "Wikimedia Commons",
+   "creator": "Keisotyo",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardisia_pusilla_turukouji13.jpg",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ardisia_pusilla_turukouji13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "checkedAt": "2026-11-16"
   },
   "scabiosa comosa": {
    "nm": "솔체꽃",
@@ -613,16 +613,16 @@
   },
   "primula sieboldii": {
    "nm": "앵초",
-   "file": "primula-sieboldii-v1.jpg",
+   "file": "primula-sieboldii-v2.jpg",
    "w": 480,
    "h": 360,
-   "source": "국립수목원",
-   "creator": "국립수목원",
-   "license": "국립수목원 표준식물목록(이용허락 제한 없음)",
-   "licenseUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "sourceUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "originalUrl": "https://www.nature.go.kr/fileUpload/stplt/scnm/image/common/Primula_sieboldii_-Mikado-_1K.JPG",
-   "checkedAt": "2026-10-05"
+   "source": "Wikimedia Commons",
+   "creator": "KENPEI",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Primula_sieboldii2.jpg",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Primula_sieboldii2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "checkedAt": "2026-11-16"
   },
   "erythronium japonicum": {
    "nm": "얼레지",
@@ -730,16 +730,16 @@
   },
   "rhododendron mucronulatum": {
    "nm": "진달래",
-   "file": "rhododendron-mucronulatum-v1.jpg",
+   "file": "rhododendron-mucronulatum-v2.jpg",
    "w": 480,
    "h": 360,
-   "source": "국립수목원",
-   "creator": "국립수목원",
-   "license": "국립수목원 표준식물목록(이용허락 제한 없음)",
-   "licenseUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "sourceUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "originalUrl": "https://www.nature.go.kr/fileUpload/stplt/scnm/image/common/Rhododendron_mucronulatum_-Cornell_Pink-_1K.JPG",
-   "checkedAt": "2026-10-05"
+   "source": "Wikimedia Commons",
+   "creator": "Tae Hoon Kang",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea-Jindallae-Rhododendron_mucronulatum-01.jpg",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Korea-Jindallae-Rhododendron_mucronulatum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "checkedAt": "2026-11-16"
   },
   "rosa": {
    "nm": "찔레꽃",
@@ -808,16 +808,16 @@
   },
   "fatsia japonica": {
    "nm": "팔손이",
-   "file": "fatsia-japonica-v1.jpg",
+   "file": "fatsia-japonica-v2.jpg",
    "w": 480,
    "h": 360,
-   "source": "국립수목원",
-   "creator": "국립수목원",
-   "license": "국립수목원 표준식물목록(이용허락 제한 없음)",
-   "licenseUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "sourceUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "originalUrl": "https://www.nature.go.kr/fileUpload/stplt/scnm/image/common/Fatsia_japonica_-Variegata-_1L.JPG",
-   "checkedAt": "2026-10-05"
+   "source": "Wikimedia Commons",
+   "creator": "Fernando Losada Rodríguez",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fatsia_japonica.003_-_Zapateira.jpg",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Fatsia_japonica.003_-_Zapateira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "checkedAt": "2026-11-16"
   },
   "stellera chamaejasme": {
    "nm": "피뿌리풀",
@@ -847,16 +847,16 @@
   },
   "rosa rugosa": {
    "nm": "해당화",
-   "file": "rosa-rugosa-v1.jpg",
+   "file": "rosa-rugosa-v2.jpg",
    "w": 480,
    "h": 360,
-   "source": "국립수목원",
-   "creator": "국립수목원",
-   "license": "국립수목원 표준식물목록(이용허락 제한 없음)",
-   "licenseUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "sourceUrl": "https://www.data.go.kr/data/15116414/fileData.do",
-   "originalUrl": "https://www.nature.go.kr/fileUpload/stplt/scnm/image/common/Rosa_rugosa_-Alba-_1K.JPG",
-   "checkedAt": "2026-10-05"
+   "source": "Wikimedia Commons",
+   "creator": "Mary Hutchison",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_rugosa_bloom.jpg",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Rosa_rugosa_bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "checkedAt": "2026-11-16"
   }
  }
 }
