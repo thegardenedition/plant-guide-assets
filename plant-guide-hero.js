@@ -32,7 +32,7 @@ function kick(t){var ph=(t%(2*B))/(2*B);return Math.exp(-ph*6);}
   if(document.getElementById('pgh-style'))return;
   var s=document.createElement('style');s.id='pgh-style';
   s.textContent=
-'#pherovid{--pgh-ink:#0A0A0A;--pgh-g1:#6E6E6E;--pgh-line:#E6E6E6;--pgh-green:#0B5345;--pgh-font:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}'+
+'#pherovid{--pgh-ink:#0A0A0A;--pgh-g1:#6E6E6E;--pgh-line:#E6E6E6;--pgh-green:#123524;--pgh-font:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}'+
 '#pherovid .pgh-stage{position:absolute;left:0;top:0;width:1440px;height:200px;transform-origin:0 0;font-family:var(--pgh-font);word-break:keep-all}'+
 '#pherovid .pgh-eye{position:absolute;left:144px;top:22px;width:636px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:12px;letter-spacing:.24em;color:var(--pgh-g1)}'+
 '#pherovid .pgh-eye b{font-weight:700;color:var(--pgh-ink)}'+

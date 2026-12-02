@@ -18,46 +18,46 @@
 /* ②③ 검색 전 둘러보기(#pexplore) — 이달에 피는 꽃 줄 · 바로가기 · 초성 색인. 새 요소는 radius 0, 글자 12px 이상. 칩·초성은 라이브 .fchip 컴포넌트를 그대로 재사용(토큰 예외). */
 .pg-explore,#pexplore{margin:0;text-align:left} /* 임베드 #pinit 에 인라인 text-align:center 가 있어(옛 한 줄 안내문용) 제목·출처 목록이 가운데로 나오던 것을 시안 v1 대로 왼쪽 정렬로 */
 .pg-rail-sec{margin:0 0 28px}
-.pg-eh h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin:0 0 14px;color:#121212}
-.pg-mo{display:inline-block;font-size:12px;font-weight:600;color:#0B5345;border:1px solid #0B5345;padding:1px 7px;margin-left:8px;vertical-align:2px}
+.pg-eh h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin:0 0 14px;color:#111111}
+.pg-mo{display:inline-block;font-size:12px;font-weight:600;color:#123524;border:1px solid #123524;padding:1px 7px;margin-left:8px;vertical-align:2px}
 .pg-railwrap{position:relative}
 .pg-railwrap:after{content:"";position:absolute;right:0;top:0;bottom:0;width:48px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff);pointer-events:none}
 .pg-rail{display:flex;gap:14px;list-style:none;margin:0;padding:0 0 6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
 .pg-bci{flex:0 0 190px;min-width:0;scroll-snap-align:start}
-.pg-bc{display:block;background:#fff;border:1px solid #E6E6E6;color:#121212;text-decoration:none;transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .5s cubic-bezier(.16,1,.3,1)}
-.pg-bc:focus-visible{outline:2px solid #0B5345;outline-offset:3px}
+.pg-bc{display:block;background:#fff;border:1px solid #E6E6E6;color:#111111;text-decoration:none;transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .5s cubic-bezier(.16,1,.3,1)}
+.pg-bc:focus-visible{outline:2px solid #123524;outline-offset:3px}
 .pg-bc-img{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#F2F2F2;overflow:hidden} /* position: 사진 출처 줄(.pc-credit) 기준 */
 .pg-bc-img img{width:100%;height:100%;object-fit:cover;display:block}
 .pg-bc-nm{display:block;font-size:16px;font-weight:600;line-height:1.3;margin:12px 14px 2px}
 .pg-bc-sc{display:block;font-size:12px;font-style:italic;color:#6E6E6E;margin:0 14px 14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pg-railbtn{display:none;position:absolute;right:6px;top:38%;z-index:2;width:36px;height:36px;border:1px solid #E6E6E6;background:#fff;font-size:22px;line-height:1;cursor:pointer;color:#121212;transition:transform .5s cubic-bezier(.16,1,.3,1)}
-.pg-railbtn:focus-visible{outline:2px solid #0B5345;outline-offset:2px}
-@media (hover:hover){.pg-bc:hover{transform:translateY(-3px);border-color:#0B5345}.pg-railbtn{display:block}.pg-railbtn:hover{transform:translateX(2px)}}
+.pg-railbtn{display:none;position:absolute;right:6px;top:38%;z-index:2;width:36px;height:36px;border:1px solid #E6E6E6;background:#fff;font-size:22px;line-height:1;cursor:pointer;color:#111111;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.pg-railbtn:focus-visible{outline:2px solid #123524;outline-offset:2px}
+@media (hover:hover){.pg-bc:hover{transform:translateY(-3px);border-color:#123524}.pg-railbtn{display:block}.pg-railbtn:hover{transform:translateX(2px)}}
 /* [대표 10-19 「디자인 구리다」] 둘러보기 하단 — 상자 3개 대신 위 굵은 선 + 세로 구분선 한 줄 띠, 꽃 색은 이름 붙은 색 점, 햇빛은 아이콘, 칩·초성은 각진(radius 0) 한 가족 */
 .pg-short{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;margin:6px 0 26px;border-top:2px solid #191919}
 .pg-sc{padding:22px 28px 6px 0;background:none;border:0}
 .pg-sc+.pg-sc{padding-left:28px;border-left:1px solid #E4E4DF}
-.pg-sc h3{font-size:13px;font-weight:700;letter-spacing:.02em;margin:0 0 16px;color:#0B5345}
+.pg-sc h3{font-size:13px;font-weight:700;letter-spacing:.02em;margin:0 0 16px;color:#123524}
 .pg-sws{display:grid;grid-template-columns:repeat(7,1fr);gap:16px 4px;max-width:360px}
 .pg-sw{display:flex;flex-direction:column;align-items:center;gap:7px;width:auto;height:auto;padding:0;border:0;background:none;cursor:pointer;font-family:inherit;color:#191919}
 .pg-sw-c{display:block;width:34px;height:34px;border-radius:50%;border:1px solid rgba(18,18,18,.16);transition:transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s cubic-bezier(.16,1,.3,1)}
 .pg-sw-t{font-size:12px;line-height:1.2;color:#3A3A38}
-.pg-sw:focus-visible{outline:2px solid #0B5345;outline-offset:5px}
+.pg-sw:focus-visible{outline:2px solid #123524;outline-offset:5px}
 .pg-sw[title="흰색"] .pg-sw-c{border-color:#BDBDB5}
-.pg-sw.active .pg-sw-c{box-shadow:0 0 0 2px #FAFAF8,0 0 0 4px #0B5345}
-.pg-sw.active .pg-sw-t{color:#0B5345;font-weight:700}
-@media (hover:hover){.pg-sw:hover .pg-sw-c{transform:translateY(-2px);box-shadow:0 4px 10px rgba(18,18,18,.16)}.pg-sw:hover .pg-sw-t{color:#0B5345}}
+.pg-sw.active .pg-sw-c{box-shadow:0 0 0 2px #FAFAF8,0 0 0 4px #123524}
+.pg-sw.active .pg-sw-t{color:#123524;font-weight:700}
+@media (hover:hover){.pg-sw:hover .pg-sw-c{transform:translateY(-2px);box-shadow:0 4px 10px rgba(18,18,18,.16)}.pg-sw:hover .pg-sw-t{color:#123524}}
 .pg-chipgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .pg-lightgrid{grid-template-columns:1fr}
 #pexplore .pg-chip,#pexplore .pg-idxchip{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 14px;border:1px solid #D6D6CF;border-radius:0;background:#fff;color:#191919;font-family:inherit;font-size:13px;font-weight:500;line-height:1;white-space:nowrap;cursor:pointer;transition:border-color .3s cubic-bezier(.16,1,.3,1),color .3s cubic-bezier(.16,1,.3,1),background-color .3s cubic-bezier(.16,1,.3,1)}
 #pexplore .pg-lightgrid .pg-chip{justify-content:flex-start}
-.pg-ic{width:20px;height:20px;flex:none;color:#0B5345}
-@media (hover:hover){#pexplore .pg-chip:hover,#pexplore .pg-idxchip:hover{border-color:#0B5345;color:#0B5345}}
-#pexplore .pg-chip:focus-visible,#pexplore .pg-idxchip:focus-visible{outline:2px solid #0B5345;outline-offset:2px}
-#pexplore .pg-idxchip.active,#pexplore .pg-chip.active{background:#0B5345;border-color:#0B5345;color:#fff}
+.pg-ic{width:20px;height:20px;flex:none;color:#123524}
+@media (hover:hover){#pexplore .pg-chip:hover,#pexplore .pg-idxchip:hover{border-color:#123524;color:#123524}}
+#pexplore .pg-chip:focus-visible,#pexplore .pg-idxchip:focus-visible{outline:2px solid #123524;outline-offset:2px}
+#pexplore .pg-idxchip.active,#pexplore .pg-chip.active{background:#123524;border-color:#123524;color:#fff}
 #pexplore .pg-chip.active .pg-ic{color:#fff}
 .pg-idx{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:18px 0 4px;border-top:1px solid #E4E4DF}
-.pg-idx-l{font-size:13px;font-weight:700;color:#0B5345;margin-right:12px}
+.pg-idx-l{font-size:13px;font-weight:700;color:#123524;margin-right:12px}
 #pexplore .pg-idxchip{min-width:40px;height:38px;padding:0 10px}
 #pexplore .pg-short,#pexplore .pg-idx,#pexplore .pg-credits,#pexplore .pg-eh{word-break:keep-all}
 /* 이달의 꽃 줄 사진 위 출처 줄은 없앴다(대표 11-04) — 출처·라이선스는 줄 아래 .pg-credits 목록 한 곳에만 */
@@ -95,7 +95,7 @@
   html.pg-v1 #pgrid .pg-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #E6E6E6}
   html.pg-v1 #pgrid .pg-facts div{min-width:0}
   html.pg-v1 #pgrid .pg-facts span{display:block;font-size:12px;color:#6E6E6E}
-  html.pg-v1 #pgrid .pg-facts b{display:block;font-size:14px;font-weight:600;color:#121212;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  html.pg-v1 #pgrid .pg-facts b{display:block;font-size:14px;font-weight:600;color:#111111;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
 
 /* 이달의 꽃 줄 — 사진 확정 전 높이 예약(레이아웃 이동 방지). 확정된 카드만 그려지고, 후보가 모자라 줄이 사라지는 경우 외에는 이동 없음 */
@@ -107,22 +107,22 @@
 .pg-credits{margin:10px 0 26px;font-size:12px;line-height:1.6;color:#6E6E6E}
 .pg-credits summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 0;color:#6E6E6E;font-weight:500;list-style:none;border-bottom:1px solid #C9C9C2}
 .pg-credits summary::-webkit-details-marker{display:none}
-.pg-credits summary::after{content:"+";font-size:14px;line-height:1;color:#0B5345}
+.pg-credits summary::after{content:"+";font-size:14px;line-height:1;color:#123524}
 .pg-credits[open] summary::after{content:"2"}
-.pg-credits summary:focus-visible{outline:2px solid #0B5345;outline-offset:2px}
+.pg-credits summary:focus-visible{outline:2px solid #123524;outline-offset:2px}
 .pg-credits ul{list-style:none;margin:6px 0 0;padding:0;columns:2;column-gap:28px}
 .pg-credits li{break-inside:avoid;margin:0 0 5px}
-.pg-credits b{color:#121212;font-weight:600}
-.pg-credits a{color:#0B5345;text-decoration:underline}
+.pg-credits b{color:#111111;font-weight:600}
+.pg-credits a{color:#123524;text-decoration:underline}
 .pg-credits .pg-mod{color:#6E6E6E}
 @media (max-width:640px){.pg-credits ul{columns:1}}
 
 /* ① 사진 버튼 · ② 상태 줄 · 안내 문구 · 구분선 — 임베드 마크업(디자인 세션)이 클래스만 붙이면 되도록 여기서 모양을 잡는다(사양서 41-마크업-사양서 §2, 시안 v1).
    html.pg-v1 과 무관(요소가 있을 때만 쓰임). 초록 채움은 첫 화면의 유일한 채움 버튼, radius 0, 높이 60px(터치 44px 이상). 움직임은 transform·opacity 만. */
-button.pg-cta{display:flex;align-items:center;gap:14px;box-sizing:border-box;width:100%;max-width:480px;min-height:60px;margin:0;padding:0 22px;border:0;border-radius:0;background:#0B5345;color:#fff;font:600 16px/1 Pretendard,"Noto Sans KR",system-ui,sans-serif;text-align:left;cursor:pointer;transition:transform .5s cubic-bezier(.16,1,.3,1),background .5s cubic-bezier(.16,1,.3,1);-webkit-appearance:none;appearance:none}
-button.pg-cta:hover{background:#083D33;transform:translateY(-2px)}
+button.pg-cta{display:flex;align-items:center;gap:14px;box-sizing:border-box;width:100%;max-width:480px;min-height:60px;margin:0;padding:0 22px;border:0;border-radius:0;background:#123524;color:#fff;font:600 16px/1 Pretendard,"Noto Sans KR",system-ui,sans-serif;text-align:left;cursor:pointer;transition:transform .5s cubic-bezier(.16,1,.3,1),background .5s cubic-bezier(.16,1,.3,1);-webkit-appearance:none;appearance:none}
+button.pg-cta:hover{background:#0B2418;transform:translateY(-2px)}
 button.pg-cta:active{transform:scale(.98)}
-button.pg-cta:focus-visible{outline:2px solid #0B5345;outline-offset:3px}
+button.pg-cta:focus-visible{outline:2px solid #123524;outline-offset:3px}
 button.pg-cta svg{flex:0 0 auto}
 button.pg-cta .pg-cta-arrow{margin-left:auto;width:32px;height:32px;display:grid;place-items:center;background:rgba(255,255,255,.14)}
 /* 사진 분석 중(JS 가 disabled·aria-busy="true" 를 건다): 색을 낮추고 아이콘 자리에 돌아가는 표시 */
@@ -131,10 +131,10 @@ button.pg-cta[aria-busy="true"]>svg:first-child{display:none}
 button.pg-cta[aria-busy="true"]:before{content:"";flex:0 0 22px;width:22px;height:22px;box-sizing:border-box;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:pg-rot .8s linear infinite}
 @keyframes pg-rot{to{transform:rotate(360deg)}}
 /* 상태 줄 — 항상 존재하고 비어 있어도 22px 를 차지해 문구가 나타나도 아래가 밀리지 않는다(CLS 0). 실패는 JS 가 role="alert" 로 바꾼다. */
-.pg-status{min-height:22px;margin:10px 0 0;max-width:480px;font-size:13px;line-height:22px;color:#0B5345}
+.pg-status{min-height:22px;margin:10px 0 0;max-width:480px;font-size:13px;line-height:22px;color:#123524}
 .pg-status[role="alert"]{color:#DC2B2B}
-.pg-retry{border:0;background:none;margin:0 0 0 8px;padding:0;font:600 13px/22px Pretendard,"Noto Sans KR",system-ui,sans-serif;color:#121212;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.pg-retry:focus-visible{outline:2px solid #0B5345;outline-offset:2px}
+.pg-retry{border:0;background:none;margin:0 0 0 8px;padding:0;font:600 13px/22px Pretendard,"Noto Sans KR",system-ui,sans-serif;color:#111111;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.pg-retry:focus-visible{outline:2px solid #123524;outline-offset:2px}
 .pg-cta-help{max-width:480px;margin:10px 0 22px;font-size:13px;line-height:1.5;color:#6E6E6E}
 .pg-help-m{display:none}
 @media (max-width:640px){.pg-help-d{display:none}.pg-help-m{display:inline}}
