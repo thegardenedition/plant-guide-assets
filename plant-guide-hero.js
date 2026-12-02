@@ -91,7 +91,7 @@ var LAY=[];for(var p=0;p<PHOTOS;p++){var lay=el('div','pgh-lay',layers);var sl=[
 var bSound=el('button','pgh-ctl pgh-sound',host,'소리 켜기');bSound.type='button';
 var bPause=el('button','pgh-ctl pgh-pause',host,'❚❚');bPause.type='button';bPause.setAttribute('aria-pressed','false');bPause.setAttribute('aria-label','애니메이션 일시정지');
 bSound.hidden=true;bPause.hidden=true;
-if(!host.getAttribute('role')){host.setAttribute('role','img');host.setAttribute('aria-label','식물도감. 이름으로 찾고, 사진으로 찾고. 꽃 색상·햇빛·식물 유형으로 고르고. 이름을 알면 정원이 보인다. 오른쪽에 매거진 그린이 찍은 그라스, 사초, 살비아, 꿀벌이 앉은 꽃, 정원 전경 사진이 차례로.');}
+if(!host.getAttribute('role')){host.setAttribute('role','img');host.setAttribute('aria-label','식물도감. 이름으로 찾고, 사진으로 찾고. 꽃 색상·햇빛·식물 유형으로 고르고. 이름을 알면 정원이 보인다. 오른쪽에 매거진그린이 찍은 그라스, 사초, 살비아, 꿀벌이 앉은 꽃, 정원 전경 사진이 차례로.');}
 
 /* ── 배치: ≥1024 는 1440×200 무대를 폭 비율로 줄이고(기존), 1024 미만(모바일·태블릿)은 같은 장면을 위아래로 쌓은 세로형 무대(높이 280px 고정, 글 최소 34px)로 그린다 ── */
 var MH=280; /* 모바일 무대 높이(px) — plant-guide.css 의 #pherovid 높이(≤1023px)와 같아야 CLS 0 */
