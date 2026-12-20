@@ -199,6 +199,7 @@ div:has(>#pfstory){display:none}
 #pnPage [style*="color:#ABABAB" i],#pnPage [style*="color:#787878" i],#pov [style*="color:#ABABAB" i],#pov [style*="color:#787878" i],#pfilterprogress,#pdcredit,#pfcolor .clabel{color:#6E6E6E!important}
 #pnPage [style*="font-size:9px"],#pnPage [style*="font-size:10px"],#pnPage [style*="font-size:11px"],#pov [style*="font-size:10px"],#pov [style*="font-size:11px"],#pfilterprogress,#pdcredit,#pfcolor .clabel,.psearchbar .psearch-submit{font-size:12px!important}
 #pdbadge{opacity:.75!important} /* 초록 바탕 위 흰 글자 50%(4.5:1 미달) → 75% */
+#pdhead button{z-index:3} /* 반투명 배지(opacity<1 은 위층이 된다)가 폭 전체로 깔려 ✕ 를 덮어 태블릿에서 눌러도 안 닫혔다 — 모든 폭에서 ✕ 를 위로 */
 #pdcredit a{display:inline-block;padding:12px 4px;margin:-12px 0} /* 「원본 보기」 누르는 높이 12→36px, 줄 높이는 그대로 */
 @media (pointer:coarse){
   #pdhead button{width:44px!important;height:44px!important;display:flex!important;align-items:center;justify-content:center} /* 태블릿(641~1023) 닫기 ✕ 28px → 44px(폰은 이미 44) */
