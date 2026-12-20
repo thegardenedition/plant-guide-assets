@@ -107,7 +107,7 @@
 .pg-credits summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:3px 0;color:#6E6E6E;font-weight:500;list-style:none;border-bottom:1px solid #C9C9C2}
 .pg-credits summary::-webkit-details-marker{display:none}
 .pg-credits summary::after{content:"+";font-size:14px;line-height:1;color:#123524}
-.pg-credits[open] summary::after{content:"2"}
+.pg-credits[open] summary::after{content:"\2212"} /* 펼침 기호 「−」 — 10-19부터 인코딩이 깨져(U+0091+「2」) 「2」로 보이던 것, 12-20 이스케이프로 고침 */
 .pg-credits summary:focus-visible{outline:2px solid #123524;outline-offset:2px}
 .pg-credits ul{list-style:none;margin:6px 0 0;padding:0;columns:2;column-gap:28px}
 .pg-credits li{break-inside:avoid;margin:0 0 5px}
@@ -185,10 +185,27 @@ div:has(>#pfstory){display:none}
   html:not(.pg-noside) .pg-status:empty{min-height:0;margin:0}
   html:not(.pg-noside) .pg-or{margin:12px 0 10px!important}
   html:not(.pg-noside) .pn-bottom-wrap{padding-top:20px!important}
-  html:not(.pg-noside) #pfilterbar{padding:14px 16px!important}
-  html:not(.pg-noside) #pfilterbar .pfilter-header{margin-bottom:0!important}
-  html:not(.pg-noside) #pfilterbody:not(.pfilterbody-collapsed){margin-top:14px}
+  html:not(.pg-noside) #pfilterbar{padding:0 16px!important} /* [12-20 묶음 1] 위아래 여백을 머리 줄 높이로 옮겨 누르는 곳을 17px→46px(겉 높이는 그대로) */
+  html:not(.pg-noside) #pfilterbar .pfilter-header{margin-bottom:0!important;min-height:46px;align-items:center}
+  html:not(.pg-noside) #pfilterbody:not(.pfilterbody-collapsed){padding-bottom:14px}
   html:not(.pg-noside) #pindex{flex-wrap:nowrap!important;overflow-x:auto;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none} /* 초성 줄: 3줄로 접히던 것을 한 줄 가로 스크롤로(오른쪽 칩이 화면 끝에 걸쳐 더 있음을 알림) */
   html:not(.pg-noside) #pindex::-webkit-scrollbar{display:none}
   html:not(.pg-noside) #pindex .fchip{flex:none}
+}
+
+/* [2026-12-20 대표 「1」 — 디자인 전수 검사 묶음 1] 대비·글자 크기·누르는 영역.
+   웹플로 임베드의 인라인 스타일(우리가 못 고치는 쪽)은 여기서 덮고, 도감 JS 가 그리는 쪽은 plant-guide.js 에서 값을 직접 고쳤다.
+   회색은 사이트 기존 #6E6E6E(흰 바탕 5.1:1 — 새 회색 추가 금지, 디자인 세션 09-19), 글자는 12px 하한. */
+#pnPage [style*="color:#ABABAB" i],#pnPage [style*="color:#787878" i],#pov [style*="color:#ABABAB" i],#pov [style*="color:#787878" i],#pfilterprogress,#pdcredit,#pfcolor .clabel{color:#6E6E6E!important}
+#pnPage [style*="font-size:9px"],#pnPage [style*="font-size:10px"],#pnPage [style*="font-size:11px"],#pov [style*="font-size:10px"],#pov [style*="font-size:11px"],#pfilterprogress,#pdcredit,#pfcolor .clabel,.psearchbar .psearch-submit{font-size:12px!important}
+#pdbadge{opacity:.75!important} /* 초록 바탕 위 흰 글자 50%(4.5:1 미달) → 75% */
+#pdcredit a{display:inline-block;padding:12px 4px;margin:-12px 0} /* 「원본 보기」 누르는 높이 12→36px, 줄 높이는 그대로 */
+@media (pointer:coarse){
+  #pdhead button{width:44px!important;height:44px!important;display:flex!important;align-items:center;justify-content:center} /* 태블릿(641~1023) 닫기 ✕ 28px → 44px(폰은 이미 44) */
+  #pcnt>button,#pgrid .pc-cmpbtn{min-height:44px!important}
+}
+/* 칩은 접힘 패널(768↓)과 초성 줄에서만 키운다 — 769↑ 필터 패널은 비어 있을 때 높이를 미리 잡아 두는 값(위 :empty 예약)이 있어 키우면 채워질 때 밀림이 생긴다 */
+@media (max-width:768px) and (pointer:coarse){
+  #pindex .fchip,#pfilterbody .fchip{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px}
+  #pfcolor .cchip{min-width:44px}
 }
